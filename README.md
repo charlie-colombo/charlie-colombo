@@ -1,8 +1,8 @@
 # Hi, I'm Charlie
 
-First-year Computer Science student at Metropolitan College (Athens)  
-Passionate about software development, problem solving & building real-world projects  
-Currently focused on improving my programming fundamentals  
+Undergraduate Computer Science student at Metropolitan College (Athens)  
+Passionate about software development, problem solving & algorithmic thinking 
+Currently focused on improving my programming fundamentals
 
 ---
 
