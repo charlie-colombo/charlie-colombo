@@ -1,8 +1,6 @@
 # Hi, I'm Charlie
 
-Undergraduate Computer Science student at Metropolitan College (Athens)  
-Passionate about software development, problem solving & algorithmic thinking 
-Currently focused on improving my programming fundamentals
+Undergraduate Computer Science student at Metropolitan College (Athens) 
 
 ---
 
@@ -10,13 +8,13 @@ Currently focused on improving my programming fundamentals
 
 - Programming fundamentals & algorithms
 - Git & GitHub
-- Basic web development (HTML)
+- Web development
 
 ---
 
 ## Featured Projects
 
-Check my coursework repository here:  
+Check one of my coursework repository here:  
 https://github.com/charlie-colombo/Software-Dev-CW1-CN4001
 
 ---
@@ -25,9 +23,9 @@ https://github.com/charlie-colombo/Software-Dev-CW1-CN4001
 
 - Java
 - Basic HTML & CSS
-- GitHub
+- PHP
+- Git & GitHub
 - Markdown
-- IntelliJ IDEA
 
 ---
 
